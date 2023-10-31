@@ -1,1 +1,1 @@
-Welcome to the gl-ar300m-ext-nand wiki!
+- [查看快速刷写教程>>>](https://github.com/jcleng/gl-ar300m-ext-nand/wiki/%E5%BF%AB%E9%80%9F%E5%88%B7%E5%86%99)
